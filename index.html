@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Only For You ❤️</title>
+
+<style>
+body {
+  background: linear-gradient(to bottom, #ffdee9, #b5fffc);
+  text-align: center;
+  font-family: 'Comic Sans MS', cursive;
+  overflow: hidden;
+}
+
+h1 {
+  color: #ff2f92;
+  margin-top: 20px;
+}
+
+p {
+  font-size: 20px;
+  color: #333;
+}
+
+img {
+  width: 260px;
+  margin-top: 30px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  background: #ff4f9a;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff2f92;
+}
+
+.heart {
+  position: absolute;
+  color: red;
+  font-size: 24px;
+  animation: float 4s infinite;
+}
+
+@keyframes float {
+  0% {transform: translateY(0); opacity: 1;}
+  100% {transform: translateY(-800px); opacity: 0;}
+}
+</style>
+</head>
+
+<body>
+
+<img src="https://media.giphy.com/media/v6aOjy0Qo1fIA/giphy.gif">
+<h1>I Love You So Much ❤️</h1>
+<p>My cute biral says: mewww mewww 😽</p>
+<p>Come here baby… ador nao 🤗💋</p>
+
+<button onclick="kiss()">Click for Kiss 😘</button>
+
+<audio autoplay loop>
+  <source src="https://www.fesliyanstudios.com/play-mp3/6685" type="audio/mpeg">
+</audio>
+
+<script>
+function kiss() {
+  alert("Mewww 😽💋 I love you jaan ❤️");
+}
+
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.top = "100vh";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 4000);
+}, 300);
+</script>
+
+</body>
+</html>
